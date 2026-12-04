@@ -19,13 +19,13 @@ namespace MyRandomLib
 		switch (CharType)
 		{
 		case enCharType::SmallLetter:
-			return char(RandomNumber(97, 122));
+			return char(GetRandomNumber(97, 122));
 		case enCharType::CapitalLetter:
-			return char(RandomNumber(65, 90));
+			return char(GetRandomNumber(65, 90));
 		case enCharType::SpecialCharachter:
-			return char(RandomNumber(33, 47));
+			return char(GetRandomNumber(33, 47));
 		case enCharType::Digit:
-			return char(RandomNumber(48, 57));
+			return char(GetRandomNumber(48, 57));
 		}
 	}
 }
